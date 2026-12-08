@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T02:09:43.997Z",
+  "generatedAt": "2026-12-08T03:07:58.429Z",
   "source": "Yahoo Finance",
   "disclaimer": "Information only, reported as published. Not financial advice — no buy/sell recommendations or predictions.",
   "count": 16,
@@ -9,10 +9,10 @@
       "name": "Acumen Pharmaceuticals, Inc.",
       "price": 0.18,
       "previousClose": 3.18,
-      "changePct": -94.34,
+      "changePct": -94.31,
       "currency": "USD",
       "exchange": "NasdaqGS",
-      "asOf": "2026-12-04T21:00:01.000Z",
+      "asOf": "2026-12-07T21:00:01.000Z",
       "headlines": [
         {
           "title": "Alzheimer's families just lost one of their biggest hopes",
@@ -43,49 +43,55 @@
     {
       "ticker": "MSTR",
       "name": "Strategy Inc",
-      "price": 64.4,
+      "price": 65.07,
       "previousClose": 142.8,
-      "changePct": -54.9,
+      "changePct": -54.43,
       "currency": "USD",
       "exchange": "NasdaqGS",
-      "asOf": "2026-12-04T21:00:01.000Z",
+      "asOf": "2026-12-07T21:00:01.000Z",
       "headlines": [
         {
-          "title": "Bitcoin crashes below $42,000 as quantum stocks' big week runs into an OpenAI rumor",
-          "publisher": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html",
-          "publishedAt": "2026-12-05T01:46:23.000Z"
+          "title": "BlackRock and Fidelity line up behind Bitcoin's quantum fix",
+          "publisher": "TheStreet",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/blackrock-fidelity-line-behind-bitcoins-232754776.html",
+          "publishedAt": "2026-12-07T23:27:54.000Z"
         },
         {
-          "title": "Bitcoin's Perfect Storm Jolts Strategy Out Of Digital Credit Fantasy",
-          "publisher": "Investor's Business Daily",
-          "url": "https://finance.yahoo.com/m/0681b5e3-216d-3a88-92fd-dc2ad4529bdb/bitcoin%27s-perfect-storm-jolts.html",
-          "publishedAt": "2026-12-05T00:16:24.000Z"
-        },
-        {
-          "title": "Michael Saylor brushes off bitcoin quantum panic as Strategy's 852,500-token portfolio sinks $23 billion underwater",
-          "publisher": "Moneywise",
-          "url": "https://finance.yahoo.com/markets/crypto/articles/michael-saylor-brushes-off-bitcoin-000000669.html",
-          "publishedAt": "2026-12-05T00:00:00.000Z"
-        },
-        {
-          "title": "Strategy Sinks 9% as Bitcoin Hits 28-Month Low on Quantum Fears: Saylor Says There’s “No Credible Quantum Computer”",
+          "title": "Chamath’s Top Pair Trade Is “Short Crypto.” Coinbase’s CEO Pushes Back. Who’s Right?",
           "publisher": "TIKR",
-          "url": "https://finance.yahoo.com/markets/crypto/articles/strategy-sinks-9-bitcoin-hits-225044707.html",
-          "publishedAt": "2026-12-04T22:50:44.000Z"
+          "url": "https://finance.yahoo.com/markets/crypto/articles/chamath-top-pair-trade-short-224416146.html",
+          "publishedAt": "2026-12-07T22:44:16.000Z"
+        },
+        {
+          "title": "Empery Digital Sells All Its Bitcoin to Fund AI Data Center Push",
+          "publisher": "CryptoProwl",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/empery-digital-sells-bitcoin-fund-213600789.html",
+          "publishedAt": "2026-12-07T21:36:00.000Z"
+        },
+        {
+          "title": "Trump Media Reportedly Had to Cover a $25 Million Bitcoin Margin Call. The Stock Is Sinking 12% and Has Lost 74% This Year",
+          "publisher": "24/7 Wall St.",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/trump-media-reportedly-had-cover-200328534.html",
+          "publishedAt": "2026-12-07T20:03:28.000Z"
         }
       ]
     },
     {
       "ticker": "TMC",
       "name": "TMC the metals company Inc.",
-      "price": 2.3,
+      "price": 2.13,
       "previousClose": 4.44,
-      "changePct": -48.2,
+      "changePct": -52.03,
       "currency": "USD",
       "exchange": "NasdaqGS",
-      "asOf": "2026-12-04T21:00:00.000Z",
+      "asOf": "2026-12-07T21:00:00.000Z",
       "headlines": [
+        {
+          "title": "USA Rare Earth Sinks 12%, MP Materials Down 5% as Rare Earth Stocks Extend Slide",
+          "publisher": "TIKR",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-sinks-12-172604261.html",
+          "publishedAt": "2026-12-07T17:26:04.000Z"
+        },
         {
           "title": "TMC The Metals (TMC) Stock Looks Hard To Pin Down On Permit Progress",
           "publisher": "Simply Wall St.",
@@ -103,312 +109,162 @@
           "publisher": "ACCESS Newswire",
           "url": "https://finance.yahoo.com/small-business/articles/street-show-782-premieres-tonight-152000507.html",
           "publishedAt": "2026-11-28T15:20:00.000Z"
-        },
-        {
-          "title": "TMC (TMC) Stock Is Up 14.3% Today Without Company News",
-          "publisher": "GuruFocus.com",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/tmc-tmc-stock-14-3-184524003.html",
-          "publishedAt": "2026-11-25T18:45:24.000Z"
         }
       ]
     },
     {
       "ticker": "APLD",
       "name": "Applied Digital Corporation",
-      "price": 14.49,
+      "price": 13.18,
       "previousClose": 26.37,
-      "changePct": -45.05,
+      "changePct": -50.02,
       "currency": "USD",
       "exchange": "NasdaqGS",
-      "asOf": "2026-12-04T21:00:01.000Z",
+      "asOf": "2026-12-07T21:00:01.000Z",
       "headlines": [
         {
-          "title": "IREN Just Plunged 10% as OpenAI’s Revenue Report Hits AI Cloud Stocks. Here’s What It Means for a 66-Year-Old With $100,000 in IREN",
-          "publisher": "24/7 Wall St.",
-          "url": "https://finance.yahoo.com/technology/ai/articles/iren-just-plunged-10-openai-200544384.html",
-          "publishedAt": "2026-12-04T20:05:44.000Z"
+          "title": "Bad News for Nvidia: Neoclouds Are Now Expected to Spend $515 Billion Less Through 2030",
+          "publisher": "TIKR",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/bad-news-nvidia-neoclouds-now-233525609.html",
+          "publishedAt": "2026-12-07T23:35:25.000Z"
         },
         {
-          "title": "10 Stocks that Insiders Are Buying Right Now",
-          "publisher": "Insider Monkey",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/10-stocks-insiders-buying-now-193616996.html",
-          "publishedAt": "2026-12-04T19:36:16.000Z"
+          "title": "Bloomberg Intelligence Cut Its Neocloud Forecast 40%. Applied Digital Has $11 Billion Riding on CoreWeave",
+          "publisher": "TIKR",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/bloomberg-intelligence-cut-neocloud-forecast-232022111.html",
+          "publishedAt": "2026-12-07T23:20:22.000Z"
         },
         {
-          "title": "Why Applied Digital Stock Is Down Today",
-          "publisher": "Motley Fool",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/why-applied-digital-stock-down-182502349.html",
-          "publishedAt": "2026-12-04T18:25:02.000Z"
+          "title": "AI Data Center Builders Tap Junk Bond Market For Nearly $7B",
+          "publisher": "Stocktwits",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ai-data-center-builders-tap-204309031.html",
+          "publishedAt": "2026-12-07T20:43:09.000Z"
         },
         {
-          "title": "Applied Digital Stock Down 59% in 6 Months: Buy or Stay Away?",
-          "publisher": "Zacks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/applied-digital-stock-down-59-152200592.html",
-          "publishedAt": "2026-12-04T15:22:00.000Z"
+          "title": "Data center firms return to junk-bond market with $6.7B in deals",
+          "publisher": "Investing.com",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/data-center-firms-return-junk-190645758.html",
+          "publishedAt": "2026-12-07T19:06:45.000Z"
         }
       ]
     },
     {
       "ticker": "NVDA",
       "name": "NVIDIA Corporation",
-      "price": 138.81,
+      "price": 130.87,
       "previousClose": 230.36,
-      "changePct": -39.74,
+      "changePct": -43.19,
       "currency": "USD",
       "exchange": "NasdaqGS",
-      "asOf": "2026-12-04T21:00:01.000Z",
+      "asOf": "2026-12-07T21:00:00.000Z",
       "headlines": [
         {
-          "title": "Cerebras Systems (CBRS) Just Fell 18%. Is Confidence Cracking?",
-          "publisher": "Insider Monkey",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cerebras-systems-cbrs-just-fell-020604318.html",
-          "publishedAt": "2026-12-05T02:06:04.000Z"
+          "title": "Why one Nvidia bull keeps less tech than the S&P 500",
+          "publisher": "TheStreet",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-one-nvidia-bull-keeps-025757131.html",
+          "publishedAt": "2026-12-08T02:57:57.000Z"
         },
         {
-          "title": "The $25,000 Social Security Income Limit That Could Cost You",
+          "title": "Asian stocks mostly rise after two-day drop but AI worries linger",
+          "publisher": "AFP",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mostly-rise-two-025642471.html",
+          "publishedAt": "2026-12-08T02:56:42.000Z"
+        },
+        {
+          "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
+          "publisher": "Investor's Business Daily",
+          "url": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures%3A-nasdaq.html",
+          "publishedAt": "2026-12-08T02:52:32.000Z"
+        },
+        {
+          "title": "Here's Why Tesla Stock Crashed Today",
           "publisher": "Motley Fool",
-          "url": "https://finance.yahoo.com/economy/policy/articles/25-000-social-security-income-014902279.html",
-          "publishedAt": "2026-12-05T01:49:02.000Z"
-        },
-        {
-          "title": "Nvidia delays SEC quarterly report as it probes Huang's affairs",
-          "publisher": "CBS News",
-          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-delays-sec-quarterly-report-013431954.html",
-          "publishedAt": "2026-12-05T01:34:31.000Z"
-        },
-        {
-          "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-          "publisher": "TechCrunch",
-          "url": "https://finance.yahoo.com/technology/ai/articles/sec-filing-nvidia-faults-own-012908626.html",
-          "publishedAt": "2026-12-05T01:29:08.000Z"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/heres-why-tesla-stock-crashed-024857256.html",
+          "publishedAt": "2026-12-08T02:48:57.000Z"
         }
       ]
     },
     {
       "ticker": "TSM",
       "name": "Taiwan Semiconductor Manufacturing Company Limited",
-      "price": 358.41,
+      "price": 340.8,
       "previousClose": 428.91,
-      "changePct": -16.44,
+      "changePct": -20.54,
       "currency": "USD",
       "exchange": "NYSE",
-      "asOf": "2026-12-04T21:00:02.000Z",
+      "asOf": "2026-12-07T21:00:02.000Z",
       "headlines": [
         {
-          "title": "TSMC says it has not increased investment in Arizona factory",
-          "publisher": "Reuters",
-          "url": "https://finance.yahoo.com/technology/articles/tsmc-says-not-increased-investment-014625801.html",
-          "publishedAt": "2026-12-05T01:55:12.000Z"
+          "title": "9 Big Funds Bought SLB Last Quarter, While 7 Sold. Who’s Right?",
+          "publisher": "TIKR",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/9-big-funds-bought-slb-005019098.html",
+          "publishedAt": "2026-12-08T00:50:19.000Z"
         },
         {
-          "title": "Micron vs. Taiwan Semiconductor: The Capex Supercycle Is Big Enough for Both. Here’s the Better Buy.",
+          "title": "Citi Just Cut Its Nvidia Target to $190 From $240. It Still Sees 45% Upside",
+          "publisher": "TIKR",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/citi-just-cut-nvidia-target-224531665.html",
+          "publishedAt": "2026-12-07T22:45:31.000Z"
+        },
+        {
+          "title": "Not Nvidia. Not Broadcom. This Is the Artificial Intelligence (AI) Chip Stock Wall Street Is Underestimating for 2027.",
           "publisher": "Motley Fool",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-vs-taiwan-semiconductor-capex-012002073.html",
-          "publishedAt": "2026-12-05T01:20:02.000Z"
+          "url": "https://finance.yahoo.com/technology/ai/articles/not-nvidia-not-broadcom-artificial-222002792.html",
+          "publishedAt": "2026-12-07T22:20:02.000Z"
         },
         {
-          "title": "3 EV Stocks With P E Ratios Under 22",
-          "publisher": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/3-ev-stocks-p-e-011208071.html",
-          "publishedAt": "2026-12-05T01:12:08.000Z"
-        },
-        {
-          "title": "ASML Holding (ENXTAM:ASML) Machine Delay Slows A Major Customer’s AI Chip Ramp",
-          "publisher": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/technology/ai/articles/asml-holding-enxtam-asml-machine-001935739.html",
-          "publishedAt": "2026-12-05T00:19:35.000Z"
+          "title": "Stocks to Watch Recap: Nvidia, Micron, TSMC",
+          "publisher": "The Wall Street Journal",
+          "url": "https://finance.yahoo.com/m/d473677d-d3df-39ec-81a8-1525e78bd50e/stocks-to-watch-recap%3A.html",
+          "publishedAt": "2026-12-07T21:42:27.000Z"
         }
       ]
     },
     {
       "ticker": "IBM",
       "name": "International Business Machines Corporation",
-      "price": 270.61,
+      "price": 268.08,
       "previousClose": 234.89,
-      "changePct": 15.21,
+      "changePct": 14.13,
       "currency": "USD",
       "exchange": "NYSE",
-      "asOf": "2026-12-04T21:00:03.000Z",
+      "asOf": "2026-12-07T21:00:03.000Z",
       "headlines": [
         {
-          "title": "International Business Machines (IBM) is Amongst the Worst Names Within DJIA Index",
-          "publisher": "Insider Monkey",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/international-business-machines-ibm-amongst-014503506.html",
-          "publishedAt": "2026-12-05T01:45:03.000Z"
-        },
-        {
-          "title": "S&P 500, Nasdaq End Lower Amid Nvidia Weakness, While Quantum Security Risks Weigh On Bitcoin —  NVDA, TSLA, IBM, ANT In Focus",
-          "publisher": "Stocktwits",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-end-lower-225808140.html",
-          "publishedAt": "2026-12-04T22:58:08.000Z"
-        },
-        {
-          "title": "IBM Stock Just Gained 8% or More in a Day for Only the 27th Time Since 1962. History Says What Followed the Other 26.",
+          "title": "International Business Machines vs. ServiceNow: Which Tech Stock Is a Better Buy for 2027?",
           "publisher": "Motley Fool",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/ibm-stock-just-gained-8-220701635.html",
-          "publishedAt": "2026-12-04T22:07:01.000Z"
+          "url": "https://finance.yahoo.com/technology/articles/international-business-machines-vs-servicenow-213525848.html",
+          "publishedAt": "2026-12-07T21:35:25.000Z"
         },
         {
-          "title": "IBM (IBM) Registers a Bigger Fall Than the Market: Important Facts to Note",
-          "publisher": "Zacks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/ibm-ibm-registers-bigger-fall-214503200.html",
-          "publishedAt": "2026-12-04T21:45:03.000Z"
-        }
-      ]
-    },
-    {
-      "ticker": "WY",
-      "name": "Weyerhaeuser Company",
-      "price": 20.21,
-      "previousClose": 23.02,
-      "changePct": -12.21,
-      "currency": "USD",
-      "exchange": "NYSE",
-      "asOf": "2026-12-04T21:00:03.000Z",
-      "headlines": [
-        {
-          "title": "Weyerhaeuser Sells Oklahoma Timberlands for $104 Million, Cuts Q4 Production Outlook",
-          "publisher": "MT Newswires",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/weyerhaeuser-sells-oklahoma-timberlands-104-134339317.html",
-          "publishedAt": "2026-12-04T13:43:39.000Z"
+          "title": "AI token spending to rise 49% in 2027: IBM",
+          "publisher": "CFO Dive",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ai-token-spending-rise-49-202016810.html",
+          "publishedAt": "2026-12-07T20:20:16.000Z"
         },
         {
-          "title": "Weyerhaeuser Provides Updates on Timberlands Portfolio Optimization Actions & Fourth Quarter Operations",
-          "publisher": "PR Newswire",
-          "url": "https://finance.yahoo.com/real-estate/articles/weyerhaeuser-provides-updates-timberlands-portfolio-131500918.html",
-          "publishedAt": "2026-12-04T13:15:00.000Z"
+          "title": "IBM gets price target lift as quantum-security mandate looms",
+          "publisher": "Proactive",
+          "url": "https://finance.yahoo.com/technology/articles/ibm-gets-price-target-lift-172000114.html",
+          "publishedAt": "2026-12-07T17:20:00.000Z"
         },
         {
-          "title": "Weyerhaeuser (WY) Adds Arclin Distribution Deal, Is The 23% Undervalued View Enough?",
-          "publisher": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/weyerhaeuser-wy-adds-arclin-distribution-111013941.html",
-          "publishedAt": "2026-12-03T11:10:13.000Z"
-        },
-        {
-          "title": "Weyerhaeuser (WY) Stock Looks Reasonable Rather Than Clearly Cheap",
-          "publisher": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/weyerhaeuser-wy-stock-looks-reasonable-100809056.html",
-          "publishedAt": "2026-12-03T10:08:09.000Z"
-        }
-      ]
-    },
-    {
-      "ticker": "LNG",
-      "name": "Cheniere Energy, Inc.",
-      "price": 324.61,
-      "previousClose": 292,
-      "changePct": 11.17,
-      "currency": "USD",
-      "exchange": "NYSE",
-      "asOf": "2026-12-04T21:00:02.000Z",
-      "headlines": [
-        {
-          "title": "Cheniere Energy, Roivant Sciences set to join S&P 500 in quarterly rebalance",
-          "publisher": "Investing.com",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cheniere-energy-roivant-sciences-set-231937563.html",
-          "publishedAt": "2026-12-04T23:19:37.000Z"
-        },
-        {
-          "title": "Cheniere Energy and Roivant Sciences to Join the S&P 500. These Stocks Are Leaving.",
+          "title": "Why Morgan Stanley Prefers a Little-Known AI Supplier Over ‘Wildcard’ Apple Stock",
           "publisher": "Barrons.com",
-          "url": "https://finance.yahoo.com/m/16379c55-d02a-3fb9-9295-add8a5e9be6b/cheniere-energy-and-roivant.html",
-          "publishedAt": "2026-12-04T23:04:00.000Z"
-        },
-        {
-          "title": "Cheniere Energy and Roivant Sciences Set to Join S&P 500; Others to Join S&P MidCap 400 and S&P SmallCap 600",
-          "publisher": "PR Newswire",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cheniere-energy-roivant-sciences-set-225900999.html",
-          "publishedAt": "2026-12-04T22:59:00.000Z"
-        },
-        {
-          "title": "Chord Energy Corporation (CHRD) Down 2.8% Since Last Earnings Report: Can It Rebound?",
-          "publisher": "Zacks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/chord-energy-corporation-chrd-down-153031527.html",
-          "publishedAt": "2026-12-04T15:30:31.000Z"
-        }
-      ]
-    },
-    {
-      "ticker": "MSFT",
-      "name": "Microsoft Corporation",
-      "price": 450,
-      "previousClose": 499.7,
-      "changePct": -9.95,
-      "currency": "USD",
-      "exchange": "NasdaqGS",
-      "asOf": "2026-12-04T21:00:01.000Z",
-      "headlines": [
-        {
-          "title": "Taking a Tech Giant’s Buyout at 58, He Plans to Wait Until 70 for His Biggest Social Security Check. His Wife, 4 Years Older, Can’t Collect Her Spousal Check Until He Files: The Wait Costs Her $151,200",
-          "publisher": "24/7 Wall St.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/taking-tech-giant-buyout-58-003213354.html",
-          "publishedAt": "2026-12-05T00:32:13.000Z"
-        },
-        {
-          "title": "Nebius Group Maps Out Financing for $45 Billion AI Buildout and 1-Gigawatt Expansion",
-          "publisher": "MarketBeat",
-          "url": "https://finance.yahoo.com/technology/ai/articles/nebius-group-maps-financing-45-001209318.html",
-          "publishedAt": "2026-12-05T00:12:09.000Z"
-        },
-        {
-          "title": "Standard Chartered revises Bitcoin price targets on AI threats",
-          "publisher": "TheStreet",
-          "url": "https://finance.yahoo.com/markets/crypto/articles/standard-chartered-revises-bitcoin-price-000651914.html",
-          "publishedAt": "2026-12-05T00:06:51.000Z"
-        },
-        {
-          "title": "Post-AI Encryption: What the Federal Warning Means for Your Organization, and What to Do First",
-          "publisher": "ACCESS Newswire",
-          "url": "https://finance.yahoo.com/technology/ai/articles/post-ai-encryption-federal-warning-223500857.html",
-          "publishedAt": "2026-12-04T22:35:00.000Z"
-        }
-      ]
-    },
-    {
-      "ticker": "DVN",
-      "name": "Devon Energy Corporation",
-      "price": 43.59,
-      "previousClose": 48.06,
-      "changePct": -9.3,
-      "currency": "USD",
-      "exchange": "NYSE",
-      "asOf": "2026-12-04T21:00:02.000Z",
-      "headlines": [
-        {
-          "title": "How Many Shares of EOG Resources, Devon Energy or ConocoPhillips Pay $1,000 a Month in Dividends?",
-          "publisher": "TIKR",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/many-shares-eog-resources-devon-202253796.html",
-          "publishedAt": "2026-12-04T20:22:53.000Z"
-        },
-        {
-          "title": "What Devon Energy Holders Bought Into",
-          "publisher": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/devon-energy-holders-bought-131133749.html",
-          "publishedAt": "2026-12-02T13:11:33.000Z"
-        },
-        {
-          "title": "Can Crescent Replicate Its Permian Success in the Eagle Ford?",
-          "publisher": "Zacks",
-          "url": "https://finance.yahoo.com/energy/articles/crescent-replicate-permian-success-eagle-122300644.html",
-          "publishedAt": "2026-12-02T12:23:00.000Z"
-        },
-        {
-          "title": "Devon Energy (DVN) Following The Coterra Deal Still Looks Undervalued",
-          "publisher": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/energy/articles/devon-energy-dvn-following-coterra-231954365.html",
-          "publishedAt": "2026-12-01T23:19:54.000Z"
+          "url": "https://finance.yahoo.com/m/4e640881-f3be-3d4d-9dc0-d63d3b5db786/why-morgan-stanley-prefers-a.html",
+          "publishedAt": "2026-12-07T17:03:00.000Z"
         }
       ]
     },
     {
       "ticker": "SABS",
       "name": "SAB Biotherapeutics, Inc.",
-      "price": 3.45,
+      "price": 3.22,
       "previousClose": 3.72,
-      "changePct": -7.26,
+      "changePct": -13.44,
       "currency": "USD",
       "exchange": "NasdaqCM",
-      "asOf": "2026-12-04T21:00:00.000Z",
+      "asOf": "2026-12-07T21:00:00.000Z",
       "headlines": [
         {
           "title": "First Patient Dosed in the Investigator-led PRISE-hATG Clinical Trial of SAB-142 for the Treatment of Stage 3 Type 1 Diabetes",
@@ -437,87 +293,267 @@
       ]
     },
     {
-      "ticker": "SAP",
-      "name": "SAP SE",
-      "price": 204.46,
-      "previousClose": 215.11,
-      "changePct": -4.95,
+      "ticker": "WY",
+      "name": "Weyerhaeuser Company",
+      "price": 20.45,
+      "previousClose": 23.02,
+      "changePct": -11.16,
       "currency": "USD",
       "exchange": "NYSE",
-      "asOf": "2026-12-04T21:00:02.000Z",
+      "asOf": "2026-12-07T21:00:02.000Z",
       "headlines": [
         {
-          "title": "Stock Market Today, Dec. 4: Oracle Falls After Report OpenAI Revenue Stalled Near $50 Billion",
-          "publisher": "Motley Fool",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-4-221719481.html",
-          "publishedAt": "2026-12-04T22:17:19.000Z"
+          "title": "3 Dividend Stocks That Pay You to Own America’s Forests and Farmland",
+          "publisher": "24/7 Wall St.",
+          "url": "https://finance.yahoo.com/real-estate/articles/3-dividend-stocks-pay-own-134757345.html",
+          "publishedAt": "2026-12-07T13:47:57.000Z"
         },
         {
-          "title": "Retail Analytics Market Report 2026-2034 Forecasts Growth from $12.1 Billion (2025) to $46.3 Billion by 2034, Profiling Microsoft, Oracle, SAP, IBM, Adobe, SAS & Other Key Players",
-          "publisher": "GlobeNewswire",
-          "url": "https://finance.yahoo.com/technology/articles/retail-analytics-market-report-2026-161200737.html",
-          "publishedAt": "2026-12-04T16:12:00.000Z"
+          "title": "Weyerhaeuser Sells Oklahoma Timberlands for $104 Million, Cuts Q4 Production Outlook",
+          "publisher": "MT Newswires",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/weyerhaeuser-sells-oklahoma-timberlands-104-134339317.html",
+          "publishedAt": "2026-12-04T13:43:39.000Z"
         },
         {
-          "title": "Salesforce’s CFO Sees “Not Any Deceleration of Momentum.” Its Backlog Growth Just Slowed From 14% to 10%",
-          "publisher": "TIKR",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/salesforce-cfo-sees-not-deceleration-135036034.html",
-          "publishedAt": "2026-12-04T13:50:36.000Z"
+          "title": "Weyerhaeuser Provides Updates on Timberlands Portfolio Optimization Actions & Fourth Quarter Operations",
+          "publisher": "PR Newswire",
+          "url": "https://finance.yahoo.com/real-estate/articles/weyerhaeuser-provides-updates-timberlands-portfolio-131500918.html",
+          "publishedAt": "2026-12-04T13:15:00.000Z"
         },
         {
-          "title": "Should Salesforce Stock Be in Your Portfolio Post Solid Q3 Earnings?",
+          "title": "Weyerhaeuser (WY) Adds Arclin Distribution Deal, Is The 23% Undervalued View Enough?",
+          "publisher": "Simply Wall St.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/weyerhaeuser-wy-adds-arclin-distribution-111013941.html",
+          "publishedAt": "2026-12-03T11:10:13.000Z"
+        }
+      ]
+    },
+    {
+      "ticker": "DVN",
+      "name": "Devon Energy Corporation",
+      "price": 43.31,
+      "previousClose": 48.06,
+      "changePct": -9.88,
+      "currency": "USD",
+      "exchange": "NYSE",
+      "asOf": "2026-12-07T21:00:02.000Z",
+      "headlines": [
+        {
+          "title": "Devon Energy Eyes More Asset Sales, Accelerated Buybacks After Coterra Merger",
+          "publisher": "MarketBeat",
+          "url": "https://finance.yahoo.com/energy/articles/devon-energy-eyes-more-asset-011223169.html",
+          "publishedAt": "2026-12-08T01:12:23.000Z"
+        },
+        {
+          "title": "CRGY Captures $295M in Permian Synergies: Time to Buy or Hold?",
           "publisher": "Zacks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/salesforce-stock-portfolio-post-solid-131000906.html",
-          "publishedAt": "2026-12-04T13:10:00.000Z"
+          "url": "https://finance.yahoo.com/energy/articles/crgy-captures-295m-permian-synergies-134000299.html",
+          "publishedAt": "2026-12-07T13:40:00.000Z"
+        },
+        {
+          "title": "Devon Energy to Participate in a Fireside Chat at the Mizuho Power, Energy & Infrastructure Conference",
+          "publisher": "GlobeNewswire",
+          "url": "https://finance.yahoo.com/energy/articles/devon-energy-participate-fireside-chat-130000973.html",
+          "publishedAt": "2026-12-07T13:00:00.000Z"
+        },
+        {
+          "title": "BMO Capital Markets Adjusts Price Target on Devon Energy to $60 From $57",
+          "publisher": "MT Newswires",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/bmo-capital-markets-adjusts-price-115539707.html",
+          "publishedAt": "2026-12-07T11:55:39.000Z"
+        }
+      ]
+    },
+    {
+      "ticker": "LNG",
+      "name": "Cheniere Energy, Inc.",
+      "price": 320.56,
+      "previousClose": 292,
+      "changePct": 9.78,
+      "currency": "USD",
+      "exchange": "NYSE",
+      "asOf": "2026-12-07T21:00:02.000Z",
+      "headlines": [
+        {
+          "title": "6 Big Funds Bought Cheniere Energy Last Quarter, While 8 Sold. Who’s Right?",
+          "publisher": "TIKR",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/6-big-funds-bought-cheniere-133546495.html",
+          "publishedAt": "2026-12-06T13:35:46.000Z"
+        },
+        {
+          "title": "Cheniere Energy (LNG) Joins The S&P 500 Index",
+          "publisher": "Simply Wall St.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cheniere-energy-lng-joins-p-021713229.html",
+          "publishedAt": "2026-12-05T02:17:13.000Z"
+        },
+        {
+          "title": "Cheniere Energy, Roivant Sciences set to join S&P 500 in quarterly rebalance",
+          "publisher": "Investing.com",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cheniere-energy-roivant-sciences-set-231937563.html",
+          "publishedAt": "2026-12-04T23:19:37.000Z"
+        }
+      ]
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft Corporation",
+      "price": 458.57,
+      "previousClose": 499.7,
+      "changePct": -8.23,
+      "currency": "USD",
+      "exchange": "NasdaqGS",
+      "asOf": "2026-12-07T21:00:01.000Z",
+      "headlines": [
+        {
+          "title": "Bitcoin Is The 'King Of Comebacks' After 7 Major Crashes – AAPL, AMZN Also Make The List, Says Eric Balchunas",
+          "publisher": "Stocktwits",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-king-comebacks-7-major-023319649.html",
+          "publishedAt": "2026-12-08T02:33:19.000Z"
+        },
+        {
+          "title": "How OpenAI Growth Concerns Will Impact Microsoft (MSFT) Investors",
+          "publisher": "Simply Wall St.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/openai-growth-concerns-impact-microsoft-011147040.html",
+          "publishedAt": "2026-12-08T01:11:47.000Z"
+        },
+        {
+          "title": "S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla —  NVDA, TSLA, SPCX, MSFT In Focus",
+          "publisher": "Stocktwits",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-end-lower-001714267.html",
+          "publishedAt": "2026-12-08T00:17:14.000Z"
+        },
+        {
+          "title": "Bad News for Nvidia: Neoclouds Are Now Expected to Spend $515 Billion Less Through 2030",
+          "publisher": "TIKR",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/bad-news-nvidia-neoclouds-now-233525609.html",
+          "publishedAt": "2026-12-07T23:35:25.000Z"
+        }
+      ]
+    },
+    {
+      "ticker": "SAP",
+      "name": "SAP SE",
+      "price": 205.39,
+      "previousClose": 215.11,
+      "changePct": -4.52,
+      "currency": "USD",
+      "exchange": "NYSE",
+      "asOf": "2026-12-07T21:00:02.000Z",
+      "headlines": [
+        {
+          "title": "SAP (XTRA:SAP) Just Gave Investors Something To Think About",
+          "publisher": "Simply Wall St.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/sap-xtra-sap-just-gave-011502648.html",
+          "publishedAt": "2026-12-08T01:15:02.000Z"
+        },
+        {
+          "title": "Oracle Stock Is Down 55% in a Year, Pushing Its Dividend Yield to 2%",
+          "publisher": "TIKR",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stock-down-55-pushing-225719559.html",
+          "publishedAt": "2026-12-07T22:57:19.000Z"
+        },
+        {
+          "title": "International Business Machines vs. ServiceNow: Which Tech Stock Is a Better Buy for 2027?",
+          "publisher": "Motley Fool",
+          "url": "https://finance.yahoo.com/technology/articles/international-business-machines-vs-servicenow-213525848.html",
+          "publishedAt": "2026-12-07T21:35:25.000Z"
+        },
+        {
+          "title": "European Equities Traded in the US as American Depositary Receipts Rise in Monday Trading",
+          "publisher": "MT Newswires",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/european-equities-traded-us-american-161138473.html",
+          "publishedAt": "2026-12-07T16:11:38.000Z"
         }
       ]
     },
     {
       "ticker": "PLTR",
       "name": "Palantir Technologies Inc.",
-      "price": 177.92,
+      "price": 177.56,
       "previousClose": 174.33,
-      "changePct": 2.06,
+      "changePct": 1.85,
       "currency": "USD",
       "exchange": "NasdaqGS",
-      "asOf": "2026-12-04T21:00:00.000Z",
+      "asOf": "2026-12-07T21:00:00.000Z",
       "headlines": [
         {
-          "title": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
-          "publisher": "decrypt",
-          "url": "https://finance.yahoo.com/markets/crypto/articles/cathie-wood-ark-buys-37-200606597.html",
-          "publishedAt": "2026-12-04T20:06:06.000Z"
+          "title": "Ukraine’s MDP seeks $1bn funding round with Palantir as potential lead investor",
+          "publisher": "IntelliNews",
+          "url": "https://finance.yahoo.com/technology/articles/ukraine-mdp-seeks-1bn-funding-223622182.html",
+          "publishedAt": "2026-12-07T22:36:22.000Z"
         },
         {
-          "title": "Insider Alert: Palantir CTO Dumps $20 Million in Stock",
-          "publisher": "GuruFocus.com",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/insider-alert-palantir-cto-dumps-190059980.html",
-          "publishedAt": "2026-12-04T19:00:59.000Z"
+          "title": "CrowdStrike vs. Palantir: Which Stock Is the Better Buy for 2027?",
+          "publisher": "Motley Fool",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-vs-palantir-stock-better-213002387.html",
+          "publishedAt": "2026-12-07T21:30:02.000Z"
         },
         {
-          "title": "Datadog (DDOG) Up 9.1% Since Last Earnings Report: Can It Continue?",
-          "publisher": "Zacks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/datadog-ddog-9-1-since-153032790.html",
-          "publishedAt": "2026-12-04T15:30:32.000Z"
+          "title": "Cybersecurity vs quantum computing: which sector offers better value",
+          "publisher": "Investing.com",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cybersecurity-vs-quantum-computing-sector-212456309.html",
+          "publishedAt": "2026-12-07T21:24:56.000Z"
         },
         {
-          "title": "Palantir Stock Monitors Multiple Buy Points. Wall Street Watches.",
-          "publisher": "Investor's Business Daily",
-          "url": "https://finance.yahoo.com/m/77e8ff80-8919-3845-a517-d443bc156f91/palantir-stock-monitors.html",
-          "publishedAt": "2026-12-04T15:17:24.000Z"
+          "title": "Snowflake Stock (SNOW) Could Prove the AI Skeptics Wrong Again",
+          "publisher": "TipRanks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/snowflake-stock-snow-could-prove-210000052.html",
+          "publishedAt": "2026-12-07T21:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon.com, Inc.",
+      "price": 255.26,
+      "previousClose": 258.51,
+      "changePct": -1.26,
+      "currency": "USD",
+      "exchange": "NasdaqGS",
+      "asOf": "2026-12-07T21:00:01.000Z",
+      "headlines": [
+        {
+          "title": "Bitcoin Is The 'King Of Comebacks' After 7 Major Crashes – AAPL, AMZN Also Make The List, Says Eric Balchunas",
+          "publisher": "Stocktwits",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-king-comebacks-7-major-023319649.html",
+          "publishedAt": "2026-12-08T02:33:19.000Z"
+        },
+        {
+          "title": "Amazon favored to build UK’s biggest data center in Teesside- ITV",
+          "publisher": "Investing.com",
+          "url": "https://finance.yahoo.com/technology/articles/amazon-favored-build-uk-biggest-000209506.html",
+          "publishedAt": "2026-12-08T00:02:09.000Z"
+        },
+        {
+          "title": "Marubeni Acquires Majority Interest in Kitsch as Founders Continue to Lead One of the Fastest-Growing Brands in Haircare",
+          "publisher": "Business Wire",
+          "url": "https://finance.yahoo.com/small-business/articles/marubeni-acquires-majority-interest-kitsch-231200357.html",
+          "publishedAt": "2026-12-07T23:12:00.000Z"
         }
       ]
     },
     {
       "ticker": "PCG",
       "name": "PG&E Corporation",
-      "price": 14.57,
+      "price": 14.36,
       "previousClose": 14.3,
-      "changePct": 1.89,
+      "changePct": 0.42,
       "currency": "USD",
       "exchange": "NYSE",
-      "asOf": "2026-12-04T21:00:02.000Z",
+      "asOf": "2026-12-07T21:00:02.000Z",
       "headlines": [
+        {
+          "title": "Is PG&E Corporation Stock Underperforming the Dow?",
+          "publisher": "Barchart",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/pg-e-corporation-stock-underperforming-104445904.html",
+          "publishedAt": "2026-12-07T10:44:45.000Z"
+        },
+        {
+          "title": "5 Most Popular Utility Stocks Among Hedge Funds Heading into 2027",
+          "publisher": "Insider Monkey",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/5-most-popular-utility-stocks-004310728.html",
+          "publishedAt": "2026-12-06T00:43:10.000Z"
+        },
         {
           "title": "3 Hydrogen Stocks With Revenue Growth Up To 42%",
           "publisher": "Simply Wall St.",
@@ -529,54 +565,6 @@
           "publisher": "Trefis",
           "url": "https://finance.yahoo.com/markets/stocks/articles/pg-e-stock-ready-life-123345668.html",
           "publishedAt": "2026-12-03T12:33:45.000Z"
-        },
-        {
-          "title": "Holiday Costs Adding Up? PG&E Shares Ways to Save on Winter Energy Bills",
-          "publisher": "PR Newswire",
-          "url": "https://finance.yahoo.com/energy/articles/holiday-costs-adding-pg-e-192300426.html",
-          "publishedAt": "2026-12-02T19:23:00.000Z"
-        },
-        {
-          "title": "What Should PG&E (PCG) Investors Watch In Its Four Project Solar Push?",
-          "publisher": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/energy/articles/pg-e-pcg-investors-watch-171703268.html",
-          "publishedAt": "2026-12-02T17:17:03.000Z"
-        }
-      ]
-    },
-    {
-      "ticker": "AMZN",
-      "name": "Amazon.com, Inc.",
-      "price": 254.52,
-      "previousClose": 258.51,
-      "changePct": -1.54,
-      "currency": "USD",
-      "exchange": "NasdaqGS",
-      "asOf": "2026-12-04T21:00:01.000Z",
-      "headlines": [
-        {
-          "title": "Why Amazon fits this portfolio manager's defensive strategy",
-          "publisher": "TheStreet",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/why-amazon-fits-portfolio-managers-012519628.html",
-          "publishedAt": "2026-12-05T01:25:19.000Z"
-        },
-        {
-          "title": "Micron vs. Taiwan Semiconductor: The Capex Supercycle Is Big Enough for Both. Here’s the Better Buy.",
-          "publisher": "Motley Fool",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-vs-taiwan-semiconductor-capex-012002073.html",
-          "publishedAt": "2026-12-05T01:20:02.000Z"
-        },
-        {
-          "title": "Standard Chartered revises Bitcoin price targets on AI threats",
-          "publisher": "TheStreet",
-          "url": "https://finance.yahoo.com/markets/crypto/articles/standard-chartered-revises-bitcoin-price-000651914.html",
-          "publishedAt": "2026-12-05T00:06:51.000Z"
-        },
-        {
-          "title": "We Found a Use for AI: SEC Filings",
-          "publisher": "Barrons.com",
-          "url": "https://finance.yahoo.com/m/765dedca-3249-3335-81c4-66dc2101f9b6/we-found-a-use-for-ai%3A-sec.html",
-          "publishedAt": "2026-12-04T22:50:00.000Z"
         }
       ]
     }
